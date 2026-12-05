@@ -1,30 +1,15 @@
-<<<<<<< HEAD
-# my-portfolio
-my-portfolio
-=======
-# My First Project
+# Welcome to My Portfolio
 
-## About Me
+Hello! I'm Samra Javed, a Machine Learning and Data Analytics enthusiast with an academic background in Electronics and Computer Applications.
 
-Hello! My name is Samra Javed. I have a background in Computer Applications and Electronics. I am interested in Artificial Intelligence, Machine Learning, Data Science, and software development.
+I am passionate about exploring the intersection of Artificial Intelligence, Machine Learning, Data Science, and emerging technologies. My experience includes developing predictive models, analysing complex datasets, building intelligent applications, and working on real-world data-driven projects.
 
-I have experience working with Python, SQL, data analysis, and machine learning projects. I am excited to improve my technical skills and gain practical industry experience.
+I have worked as a Machine Learning and Data Analyst Intern at FLEXTHOR BV, Belgium, where I contributed to electricity price prediction using various machine learning and statistical techniques.
 
-## What I Want to Learn During This Internship
+My technical interests include Python, SQL, TensorFlow, Scikit-learn, Power BI, Data Visualization, Deep Learning, and AI-driven solutions.
 
-During this internship, I want to:
+Through this portfolio, I showcase my academic journey, technical skills, research interests, projects, and professional experiences.
 
-1. Improve my programming and problem-solving skills.
-2. Learn Git and GitHub for version control and project collaboration.
-3. Gain practical experience in Python and real-world projects.
-4. Understand professional software development workflows.
-5. Learn how to write clean, efficient, and maintainable code.
-6. Improve teamwork, communication, and debugging skills.
-7. Build projects that strengthen my technical portfolio.
+**My Goal:** To continuously learn, innovate, and contribute to impactful research and technology that solves real-world problems.
 
-## My Goal
-
-My goal is to gain practical knowledge, learn from experienced professionals, and become a better developer through hands-on experience.
-
-Thank you!
->>>>>>> second/main
+*Turning data into insights and ideas into intelligent solutions.*
